@@ -9,4 +9,4 @@ function addNotification($user_id, $message) {
     $stmt->execute();
     $stmt->close();
 }
-?>
+?>  
