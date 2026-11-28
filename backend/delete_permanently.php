@@ -2,7 +2,7 @@
 session_start();
 include '../backend/db_connect.php';
 
-if (!isset($_SESSION['user_id'])) {
+if (!isset($_SESSION['user_id'])) { 
     die("Unauthorized access.");
 }
 
