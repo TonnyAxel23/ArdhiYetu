@@ -3,7 +3,7 @@ session_start();
 include '../backend/db_connect.php';
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
-    $land_id = $_POST['land_id'];
+    $land_id = $_POST['land_id']; 
     $surveyor_id = $_POST['surveyor_id'];
 
     // Validate inputs
