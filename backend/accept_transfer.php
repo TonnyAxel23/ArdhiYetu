@@ -1,4 +1,4 @@
-<?php
+i<?php
 session_start();
 header('Content-Type: application/json');
 include '../backend/db_connect.php';
@@ -17,7 +17,7 @@ try {
     $request = $stmt->get_result()->fetch_assoc();
     if (!$request) throw new Exception("Invalid transfer request");
 
-    // Update land ownership
+    // Update land ownership  
     $stmt = $conn->prepare("UPDATE land_records SET owner_id=? WHERE id=?");
     $stmt->bind_param("ii", $_SESSION['user_id'], $request['land_id']);
     $stmt->execute();
